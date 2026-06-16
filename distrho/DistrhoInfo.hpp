@@ -258,7 +258,7 @@ START_NAMESPACE_DISTRHO
      /* ----------------------------------------------------------------------------------------
       * Audio/MIDI Processing */
 
-      void run(const float**, float** outputs, uint32_t frames) override
+      void run(const float** inputs, float** outputs, uint32_t frames) override
       {
           // get the mono input and output
           const float* const in  = inputs[0];
